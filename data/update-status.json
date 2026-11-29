@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-28T02:08:56.170461+00:00",
-  "ascii_observed": "2026-11-26",
-  "ascii_sha256": "b03f4df2758628cc37367e2e12fc643071ff4026322a1a389d9ebe7a7304bb85",
+  "checked_at": "2026-11-29T00:50:32.011276+00:00",
+  "ascii_observed": "2026-11-27",
+  "ascii_sha256": "363b42622328fefd02d8a5f8caafab03fcae1aea0829384c899ba166b9b4d335",
   "pck_file": "earth_000101_270223_261127.bpc",
   "pck_sha256": "65f0a6b133d59211de8425416e976efd86f732b55fefb339c1c7a6ddf8b7c606",
-  "installed_release": "2026-11-27（PCK恢复）",
-  "workflow_run": "46096460589",
+  "installed_release": "2026-11-27（JPL原始）",
+  "workflow_run": "46208102088",
   "status": "validated",
   "verification": {
-    "source_sha256": "65f0a6b133d59211de8425416e976efd86f732b55fefb339c1c7a6ddf8b7c606",
+    "source_sha256": "363b42622328fefd02d8a5f8caafab03fcae1aea0829384c899ba166b9b4d335",
     "horizons_eop_file": "eop.261127.p270223",
     "native_cases": 113524,
     "native_max_us": 1.3166718417778611,
@@ -24,5 +24,5 @@
     "threshold_us": 10,
     "scope": "Daily recovery interval, fresh boundary/polar probes and independent full-domain native checks; not exhaustive continuous-domain proof"
   },
-  "release_path": "data/releases/2026-11-27-65f0a6b133d5"
+  "release_path": "data/releases/2026-11-27-363b42622328"
 }

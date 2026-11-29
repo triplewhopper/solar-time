@@ -148,11 +148,11 @@
   "runtime": "All arithmetic local; optional user-triggered one-shot browser geolocation; no coordinate upload, storage or calculation API",
   "remaining": "Whether an original ASCII was obtained is recorded per snapshot. The Nov18 original is now obtained and matches all 137 recovered records. Remaining microsecond numerical residuals are not fully decomposed; agreement is not a physical accuracy guarantee. Far-future fixed EOP does not forecast real Earth rotation.",
   "current_snapshot": {
-    "release_label": "2026-11-27（PCK恢复）",
+    "release_label": "2026-11-27（JPL原始）",
     "source_kind": "original_ascii_verified_against_independent_pck_recovery",
-    "source_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/earth_000101_270223_261127.bpc",
-    "source_sha256": "65f0a6b133d59211de8425416e976efd86f732b55fefb339c1c7a6ddf8b7c606",
-    "base_sha256": "b03f4df2758628cc37367e2e12fc643071ff4026322a1a389d9ebe7a7304bb85",
+    "source_url": "https://ssd.jpl.nasa.gov/ftp/ssd/latest.long",
+    "source_sha256": "363b42622328fefd02d8a5f8caafab03fcae1aea0829384c899ba166b9b4d335",
+    "base_sha256": "363b42622328fefd02d8a5f8caafab03fcae1aea0829384c899ba166b9b4d335",
     "derived_range": [
       "2026-10-10",
       "2027-02-23"
@@ -163,13 +163,13 @@
     "record_count": 137,
     "window_count": 70,
     "overlap_conflicts": 0,
-    "source_file_obtained": false,
+    "source_file_obtained": true,
     "horizons_eop_file": "eop.261127.p270223",
     "pck_sha256": "65f0a6b133d59211de8425416e976efd86f732b55fefb339c1c7a6ddf8b7c606",
     "pck_source_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/earth_000101_270223_261127.bpc"
   },
   "current_verification": {
-    "source_sha256": "65f0a6b133d59211de8425416e976efd86f732b55fefb339c1c7a6ddf8b7c606",
+    "source_sha256": "363b42622328fefd02d8a5f8caafab03fcae1aea0829384c899ba166b9b4d335",
     "horizons_eop_file": "eop.261127.p270223",
     "native_cases": 113524,
     "native_max_us": 1.3166718417778611,

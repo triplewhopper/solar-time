@@ -1,9 +1,9 @@
 {
-  "eop_sha256": "b65b76c451c4542bcd4240799fcfe157d61ad92b8d413d34700539590e39976e",
-  "checked_at": "2026-11-28T02:08:56.170461+00:00",
-  "release": "2026-11-27（PCK恢复）",
+  "eop_sha256": "d71801f63fce00fde7f78e2f8a6ac3148422f845f6d161d93600f7e45a450812",
+  "checked_at": "2026-11-29T00:50:32.011276+00:00",
+  "release": "2026-11-27（JPL原始）",
   "verification": {
-    "source_sha256": "65f0a6b133d59211de8425416e976efd86f732b55fefb339c1c7a6ddf8b7c606",
+    "source_sha256": "363b42622328fefd02d8a5f8caafab03fcae1aea0829384c899ba166b9b4d335",
     "horizons_eop_file": "eop.261127.p270223",
     "native_cases": 113524,
     "native_max_us": 1.3166718417778611,
