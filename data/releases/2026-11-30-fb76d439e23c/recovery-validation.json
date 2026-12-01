@@ -1,0 +1,163 @@
+{
+  "heldout": {
+    "count": 544,
+    "fractions": [
+      0.07321,
+      0.38321,
+      0.67321,
+      0.97321
+    ],
+    "training_fractions": [
+      0.025,
+      0.125,
+      0.225,
+      0.325,
+      0.425,
+      0.525,
+      0.625,
+      0.725,
+      0.825,
+      0.925
+    ],
+    "max_axis_mas": [
+      2.403357419777915e-05,
+      3.325988948419621e-05,
+      0.040971955861443664
+    ],
+    "max_norm_mas": 0.04097195586188967,
+    "rms_norm_mas": 0.010348245730999536,
+    "worst": {
+      "utc": "2027-02-25T16:09:25.344000+00:00",
+      "residual_rotation_mas": [
+        -9.084162792650127e-08,
+        -1.6821093829933094e-07,
+        0.040971955861443664
+      ]
+    }
+  },
+  "controls": [
+    {
+      "center": "2000-01-15",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [],
+      "inferred_ut1_deviation_us": [
+        -0.005389871660099743,
+        -0.0005322249307937454,
+        -0.009100947551132776,
+        0.0008806004814232438,
+        -0.01744213307119935,
+        -0.003556383632030702,
+        0.004412925136421109,
+        -0.015560413402226914
+      ],
+      "condition_number": 717.2049618175904
+    },
+    {
+      "center": "2016-07-15",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [
+        {
+          "mjd": 57581.0,
+          "column": 5,
+          "base": -99.88,
+          "derived": -99.86999999999999,
+          "quantum": 0.01
+        }
+      ],
+      "inferred_ut1_deviation_us": [
+        -0.016892649057353992,
+        -0.0689622652316757,
+        -0.12390822234920051,
+        -0.06535044150268732,
+        -0.0351295099676463,
+        -0.026255904117533646,
+        -0.037747398096144025,
+        -0.010088356816595478
+      ],
+      "condition_number": 717.2820795388528
+    },
+    {
+      "center": "2020-06-15",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [
+        {
+          "mjd": 59012.0,
+          "column": 5,
+          "base": -107.52,
+          "derived": -107.53,
+          "quantum": 0.01
+        }
+      ],
+      "inferred_ut1_deviation_us": [
+        -0.32703538010991906,
+        -0.0522743732744857,
+        0.0966228554943882,
+        -0.1178985513661246,
+        -0.11361471052850902,
+        -0.16672722580324262,
+        -0.12224752055089994,
+        -0.19509020887653605
+      ],
+      "condition_number": 717.2285466249014
+    },
+    {
+      "center": "2024-01-01",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [],
+      "inferred_ut1_deviation_us": [
+        -0.16008151249025104,
+        -0.15943391673545193,
+        -0.08013887509150663,
+        -0.11945820688197273,
+        -0.05718599283000003,
+        -0.10038165498826856,
+        -0.009393048117090075,
+        -0.06165419108583592
+      ],
+      "condition_number": 717.1895181244184
+    }
+  ],
+  "overlap_conflicts": 0,
+  "boundary_note": "Only a sub-microsecond floating-point overshoot of the PCK end is clamped to the exact kernel end; no wider extrapolation.",
+  "overlapping_historical_controls": [
+    {
+      "center": "2000-01-15",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    },
+    {
+      "center": "2016-07-15",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    },
+    {
+      "center": "2020-06-15",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    },
+    {
+      "center": "2024-01-01",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    }
+  ],
+  "single_window_edge_failures_retained": true,
+  "original_ascii_obtained": true,
+  "original_records_compared": 137
+}
