@@ -1,0 +1,17 @@
+{
+  "source_sha256": "36f4a8da120602ddae5dae33a6c6ab7f55fec2ad96eecf50487af366ca246094",
+  "horizons_eop_file": "eop.261221.p270319",
+  "native_cases": 113524,
+  "native_max_us": 1.3166718417778611,
+  "horizons_cases": 1020,
+  "horizons_max_us": 2.4248729459941387,
+  "worst": {
+    "ms": 4102412340000,
+    "longitude": 180,
+    "latitude": -23.4567,
+    "height": 100000,
+    "error_us": 2.4248729459941387
+  },
+  "threshold_us": 10,
+  "scope": "Daily recovery interval, fresh boundary/polar probes and independent full-domain native checks; not exhaustive continuous-domain proof"
+}
