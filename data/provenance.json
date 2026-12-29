@@ -148,39 +148,39 @@
   "runtime": "All arithmetic local; optional user-triggered one-shot browser geolocation; no coordinate upload, storage or calculation API",
   "remaining": "Whether an original ASCII was obtained is recorded per snapshot. The Nov18 original is now obtained and matches all 137 recovered records. Remaining microsecond numerical residuals are not fully decomposed; agreement is not a physical accuracy guarantee. Far-future fixed EOP does not forecast real Earth rotation.",
   "current_snapshot": {
-    "release_label": "2026-12-25（JPL原始）",
+    "release_label": "2026-12-28（PCK恢复）",
     "source_kind": "original_ascii_verified_against_independent_pck_recovery",
-    "source_url": "https://ssd.jpl.nasa.gov/ftp/ssd/latest.long",
-    "source_sha256": "b816acbd416c45f90d3fa6e58a7f47caaabd8b2839785147c8826284a221b63e",
-    "base_sha256": "b816acbd416c45f90d3fa6e58a7f47caaabd8b2839785147c8826284a221b63e",
+    "source_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/earth_000101_270326_261228.bpc",
+    "source_sha256": "5419d5cfcad696cba9ace21fc1fe81ce801a5f4061edd161468d7de8c7691ffc",
+    "base_sha256": "d1352dbcd2542a07b7212fefad9d09b475d6fa7e80746ad9665a69b098a1f98d",
     "derived_range": [
-      "2026-11-07",
-      "2027-03-23"
+      "2026-11-10",
+      "2027-03-26"
     ],
-    "last_observation_utc": "2026-12-25T00:00:00+00:00",
-    "evaluation_end_mjd": 61486,
-    "support_end_mjd": 61487,
+    "last_observation_utc": "2026-12-28T00:00:00+00:00",
+    "evaluation_end_mjd": 61489,
+    "support_end_mjd": 61490,
     "record_count": 137,
     "window_count": 70,
     "overlap_conflicts": 0,
-    "source_file_obtained": true,
-    "horizons_eop_file": "eop.261225.p270323",
-    "pck_sha256": "51babbb6d09fb6a366d81f403c9ae410f468724898eea3257c804911e544217b",
-    "pck_source_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/earth_000101_270323_261225.bpc"
+    "source_file_obtained": false,
+    "horizons_eop_file": "eop.261228.p270326",
+    "pck_sha256": "5419d5cfcad696cba9ace21fc1fe81ce801a5f4061edd161468d7de8c7691ffc",
+    "pck_source_url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/earth_000101_270326_261228.bpc"
   },
   "current_verification": {
-    "source_sha256": "b816acbd416c45f90d3fa6e58a7f47caaabd8b2839785147c8826284a221b63e",
-    "horizons_eop_file": "eop.261225.p270323",
+    "source_sha256": "5419d5cfcad696cba9ace21fc1fe81ce801a5f4061edd161468d7de8c7691ffc",
+    "horizons_eop_file": "eop.261228.p270326",
     "native_cases": 113524,
     "native_max_us": 1.3166718417778611,
     "horizons_cases": 1020,
-    "horizons_max_us": 2.420638338662684,
+    "horizons_max_us": 2.3888569558039308,
     "worst": {
       "ms": 4102412340000,
-      "longitude": -135,
-      "latitude": -89.999999,
-      "height": -1000,
-      "error_us": 2.420638338662684
+      "longitude": 135,
+      "latitude": 89.999999,
+      "height": 100,
+      "error_us": 2.3888569558039308
     },
     "threshold_us": 10,
     "scope": "Daily recovery interval, fresh boundary/polar probes and independent full-domain native checks; not exhaustive continuous-domain proof"

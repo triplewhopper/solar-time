@@ -1,0 +1,155 @@
+{
+  "heldout": {
+    "count": 544,
+    "fractions": [
+      0.07321,
+      0.38321,
+      0.67321,
+      0.97321
+    ],
+    "training_fractions": [
+      0.025,
+      0.125,
+      0.225,
+      0.325,
+      0.425,
+      0.525,
+      0.625,
+      0.725,
+      0.825,
+      0.925
+    ],
+    "max_axis_mas": [
+      3.525143873347107e-05,
+      3.120794099412719e-05,
+      0.037179889885472495
+    ],
+    "max_norm_mas": 0.03717988988594903,
+    "rms_norm_mas": 0.010425394591015276,
+    "worst": {
+      "utc": "2027-03-25T16:09:25.344000+00:00",
+      "residual_rotation_mas": [
+        -1.8035146957533483e-07,
+        -5.3929082131477585e-08,
+        0.037179889885472495
+      ]
+    }
+  },
+  "controls": [
+    {
+      "center": "2000-01-15",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [],
+      "inferred_ut1_deviation_us": [
+        -0.005229328081668427,
+        -0.0007511111732583231,
+        -0.008978279453231153,
+        0.0009593144056907477,
+        -0.01751514489001238,
+        -0.003713488183620939,
+        0.004053109847745873,
+        -0.015224962623960892
+      ],
+      "condition_number": 717.2049296808734
+    },
+    {
+      "center": "2016-07-15",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [],
+      "inferred_ut1_deviation_us": [
+        -0.0019147989860357484,
+        -0.03563432926512178,
+        -0.10032249520008918,
+        -0.12283379646760295,
+        -0.032860555165825645,
+        -0.03490150390916824,
+        -0.08543175056274777,
+        0.0715671362172543
+      ],
+      "condition_number": 717.2820915136706
+    },
+    {
+      "center": "2020-06-15",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [
+        {
+          "mjd": 59012.0,
+          "column": 5,
+          "base": -107.52,
+          "derived": -107.53,
+          "quantum": 0.01
+        }
+      ],
+      "inferred_ut1_deviation_us": [
+        -0.2932703395686076,
+        -0.08689902131209237,
+        0.10774005687608224,
+        -0.07067666274451767,
+        -0.016661729773659317,
+        -0.0817759158167064,
+        -0.23828618367360832,
+        -0.1226553933975083
+      ],
+      "condition_number": 717.2285507134026
+    },
+    {
+      "center": "2024-01-01",
+      "known_record_count": 8,
+      "known_parameter_count": 40,
+      "rounding_mismatches": [],
+      "inferred_ut1_deviation_us": [
+        -0.2368487272974562,
+        -0.08140055030025906,
+        -0.14832736638936694,
+        0.054253952441740694,
+        -0.0995147502180771,
+        -0.08696819264741862,
+        -0.04791848340346405,
+        -0.08711850796316867
+      ],
+      "condition_number": 717.1895267556393
+    }
+  ],
+  "overlap_conflicts": 0,
+  "boundary_note": "Only a sub-microsecond floating-point overshoot of the PCK end is clamped to the exact kernel end; no wider extrapolation.",
+  "overlapping_historical_controls": [
+    {
+      "center": "2000-01-15",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    },
+    {
+      "center": "2016-07-15",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    },
+    {
+      "center": "2020-06-15",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    },
+    {
+      "center": "2024-01-01",
+      "known_records": 8,
+      "known_parameters": 40,
+      "minimum_independent_windows": 2,
+      "overlap_conflicts": [],
+      "rounding_mismatches": []
+    }
+  ],
+  "single_window_edge_failures_retained": true,
+  "original_ascii_obtained": false,
+  "original_records_compared": 0
+}

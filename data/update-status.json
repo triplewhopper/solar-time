@@ -1,28 +1,28 @@
 {
-  "checked_at": "2026-12-26T23:01:06.330762+00:00",
-  "ascii_observed": "2026-12-25",
-  "ascii_sha256": "b816acbd416c45f90d3fa6e58a7f47caaabd8b2839785147c8826284a221b63e",
-  "pck_file": "earth_000101_270323_261225.bpc",
-  "pck_sha256": "51babbb6d09fb6a366d81f403c9ae410f468724898eea3257c804911e544217b",
-  "installed_release": "2026-12-25（JPL原始）",
-  "workflow_run": "52021440511",
+  "checked_at": "2026-12-29T02:37:48.176897+00:00",
+  "ascii_observed": "2026-12-27",
+  "ascii_sha256": "d1352dbcd2542a07b7212fefad9d09b475d6fa7e80746ad9665a69b098a1f98d",
+  "pck_file": "earth_000101_270326_261228.bpc",
+  "pck_sha256": "5419d5cfcad696cba9ace21fc1fe81ce801a5f4061edd161468d7de8c7691ffc",
+  "installed_release": "2026-12-28（PCK恢复）",
+  "workflow_run": "52434083592",
   "status": "validated",
   "verification": {
-    "source_sha256": "b816acbd416c45f90d3fa6e58a7f47caaabd8b2839785147c8826284a221b63e",
-    "horizons_eop_file": "eop.261225.p270323",
+    "source_sha256": "5419d5cfcad696cba9ace21fc1fe81ce801a5f4061edd161468d7de8c7691ffc",
+    "horizons_eop_file": "eop.261228.p270326",
     "native_cases": 113524,
     "native_max_us": 1.3166718417778611,
     "horizons_cases": 1020,
-    "horizons_max_us": 2.420638338662684,
+    "horizons_max_us": 2.3888569558039308,
     "worst": {
       "ms": 4102412340000,
-      "longitude": -135,
-      "latitude": -89.999999,
-      "height": -1000,
-      "error_us": 2.420638338662684
+      "longitude": 135,
+      "latitude": 89.999999,
+      "height": 100,
+      "error_us": 2.3888569558039308
     },
     "threshold_us": 10,
     "scope": "Daily recovery interval, fresh boundary/polar probes and independent full-domain native checks; not exhaustive continuous-domain proof"
   },
-  "release_path": "data/releases/2026-12-25-b816acbd416c"
+  "release_path": "data/releases/2026-12-28-5419d5cfcad6"
 }

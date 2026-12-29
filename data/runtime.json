@@ -1,20 +1,20 @@
 {
-  "eop_sha256": "30e5cbf469eea58ca2308aea37687995c667d1094ec2c82b799e5dd2b0dfc09d",
-  "checked_at": "2026-12-26T23:01:06.330762+00:00",
-  "release": "2026-12-25（JPL原始）",
+  "eop_sha256": "e74efae0d164cbcb57c89ccc0ab4cf81d4542564f7d1a26bbd4263cad712944c",
+  "checked_at": "2026-12-29T02:37:48.176897+00:00",
+  "release": "2026-12-28（PCK恢复）",
   "verification": {
-    "source_sha256": "b816acbd416c45f90d3fa6e58a7f47caaabd8b2839785147c8826284a221b63e",
-    "horizons_eop_file": "eop.261225.p270323",
+    "source_sha256": "5419d5cfcad696cba9ace21fc1fe81ce801a5f4061edd161468d7de8c7691ffc",
+    "horizons_eop_file": "eop.261228.p270326",
     "native_cases": 113524,
     "native_max_us": 1.3166718417778611,
     "horizons_cases": 1020,
-    "horizons_max_us": 2.420638338662684,
+    "horizons_max_us": 2.3888569558039308,
     "worst": {
       "ms": 4102412340000,
-      "longitude": -135,
-      "latitude": -89.999999,
-      "height": -1000,
-      "error_us": 2.420638338662684
+      "longitude": 135,
+      "latitude": 89.999999,
+      "height": 100,
+      "error_us": 2.3888569558039308
     },
     "threshold_us": 10,
     "scope": "Daily recovery interval, fresh boundary/polar probes and independent full-domain native checks; not exhaustive continuous-domain proof"
